@@ -4,6 +4,23 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org).
 
+## [4.2.0] - 2026-08-25
+#### Added
+* *Nothing*
+
+#### Changed
+* Replace `react/react-compiler` rule with the correctness category and require oxlint 1.79 which now implements react-compiler rules individually.
+
+#### Deprecated
+* *Nothing*
+
+#### Removed
+* *Nothing*
+
+#### Fixed
+* *Nothing*
+
+
 ## [4.1.0] - 2026-08-04
 #### Added
 * *Nothing*
